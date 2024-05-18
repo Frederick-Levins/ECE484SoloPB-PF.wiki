@@ -1,1 +1,0 @@
-main wiki link: https://github.com/murphyn6/ECE484PinballMachine/wiki
