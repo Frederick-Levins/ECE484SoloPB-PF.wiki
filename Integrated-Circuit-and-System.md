@@ -1,6 +1,6 @@
 # System
 
-The system is set up to be fun and interactive with servos updating and sending the ball to a from scoring positions and active play. It updates using photo resistors and light intensity change detections.
+The system is set up to be fun and interactive with servos updating and sending the ball to a from scoring positions and active play. It updates using photo resistors and light intensity change detections. Please see code for more understanding.
 
 ## Integrated Circuit
 
