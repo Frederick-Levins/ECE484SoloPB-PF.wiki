@@ -1,3 +1,0 @@
-# Overall
-
-In conclusion, my playfield operated well and allowed for a fun interactive game concept. It fit a strong theme and allowed for users to enjoy replaying the game. It was not overly complex, but complex enough that it allowed for usage of multiple electrical and computer science topics. It fulfilled the requirement and rubric for the project. It was also extremely interesting and fun to do. 
